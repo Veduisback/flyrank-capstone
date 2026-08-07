@@ -1,46 +1,16 @@
-# FlyRank AI Capstone
+# React + Vite
 
-This repository contains my capstone project for the FlyRank AI Internship.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-![Node.js](https://img.shields.io/badge/Node.js-LTS-green)
-![Git](https://img.shields.io/badge/Git-Version_Control-orange)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+Currently, two official plugins are available:
 
-## Objective
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-This project demonstrates AI-assisted software development using modern development workflows and best practices.
+## React Compiler
 
-## Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- JavaScript
-- Node.js
-- Git
-- GitHub
-- Cursor AI
+## Expanding the Oxlint configuration
 
-## Development
-
-This project follows Conventional Commits and AI-assisted development practices.
-
-## Project Structure
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (LTS)
-- Git
-- Cursor (recommended)
-
-### Clone the repository
-
-```bash
-git clone https://github.com/Veduisback/flyrank-capstone.git
-```
-
-### Open in Cursor
-
-```bash
-cursor .
-```
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
