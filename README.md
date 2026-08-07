@@ -17,3 +17,5 @@ This project demonstrates AI-assisted software development using modern developm
 ## Development
 
 This project follows Conventional Commits and AI-assisted development practices.
+
+## Project Structure
