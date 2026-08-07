@@ -19,3 +19,24 @@ This project demonstrates AI-assisted software development using modern developm
 This project follows Conventional Commits and AI-assisted development practices.
 
 ## Project Structure
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (LTS)
+- Git
+- Cursor (recommended)
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Veduisback/flyrank-capstone.git
+```
+
+### Open in Cursor
+
+```bash
+cursor .
+```
+
