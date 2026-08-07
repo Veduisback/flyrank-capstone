@@ -2,6 +2,10 @@
 
 This repository contains my capstone project for the FlyRank AI Internship.
 
+![Node.js](https://img.shields.io/badge/Node.js-LTS-green)
+![Git](https://img.shields.io/badge/Git-Version_Control-orange)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 ## Objective
 
 This project demonstrates AI-assisted software development using modern development workflows and best practices.
